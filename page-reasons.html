@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Riddhi ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://cdn.pixabay.com/video/2022/10/03/133712-756919807_large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <div class="reasons-card">
+            <h2 class="reasons-title fade-in-sequence">
+                Here's why you saying yes makes me happy...
+            </h2>
+            
+            <div class="reasons-grid">
+                <div class="reason-box fade-in-sequence" style="animation-delay: 0.8s;">
+                    <div class="reason-icon">✨</div>
+                    <p>Your smile literally changes my day</p>
+                </div>
+
+                <div class="reason-box fade-in-sequence" style="animation-delay: 1.2s;">
+                    <div class="reason-icon">🌟</div>
+                    <p>You make ordinary moments feel special</p>
+                </div>
+
+                <div class="reason-box fade-in-sequence" style="animation-delay: 1.6s;">
+                    <div class="reason-icon">💫</div>
+                    <p>I feel like myself around you</p>
+                </div>
+
+                <div class="reason-box fade-in-sequence" style="animation-delay: 2s;">
+                    <div class="reason-icon">🌸</div>
+                    <p>Your laugh is genuinely contagious</p>
+                </div>
+
+                <div class="reason-box fade-in-sequence" style="animation-delay: 2.4s;">
+                    <div class="reason-icon">💝</div>
+                    <p>You have the kindest heart</p>
+                </div>
+
+                <div class="reason-box fade-in-sequence" style="animation-delay: 2.8s;">
+                    <div class="reason-icon">🎀</div>
+                    <p>Being with you feels right</p>
+                </div>
+            </div>
+
+            <button onclick="nextPage('page3.html')" class="btn-primary fade-in-sequence" style="animation-delay: 3.2s; margin-top: 2rem;">
+                Continue
+            </button>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-toggle" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-love-11.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

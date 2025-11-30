@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Riddhi ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <div class="video-background">
+        <video autoplay muted loop playsinline preload="auto">
+            <source src="https://cdn.pixabay.com/video/2022/10/03/133712-756919807_large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <div class="message-card pulse-bg">
+            <p class="message-text slide-up">
+                Riddhi, I didn't want to say this in a random chat or text.<br><br>
+                So I made something instead.<br><br>
+                I like you—not just as someone I know, but as someone I want to know better.<br><br>
+                If you're open to it, I'd love to take you out. No pressure, just… us, somewhere nice.
+            </p>
+            
+            <div class="button-group-vertical">
+                <button onclick="nextPage('finale-yes.html')" class="btn-yes-final">
+                    Yes, let's do it ❤️
+                </button>
+                <button onclick="nextPage('finale-talk.html')" class="btn-talk">
+                    Maan jao Goluaaaaa 🙂
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-toggle" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-love-11.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

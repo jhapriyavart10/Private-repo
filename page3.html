@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Riddhi ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-romantic-rose-petals-falling-down-3241-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+    <div id="confetti-container"></div>
+
+    <div class="container">
+        <div class="reveal-card scale-in">
+            <div class="animated-heart">❤️</div>
+            <p class="reveal-text">
+                Wohoooooo.....I knew you love me. 🙂<br><br>
+                I've been wanting to ask you properly, so…
+            </p>
+            <button onclick="nextPage('page-memory.html')" class="btn-primary">
+                Continue
+            </button>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-toggle" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-love-11.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+    <script>
+        createConfetti();
+    </script>
+</body>
+</html>

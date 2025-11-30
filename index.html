@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Riddhi ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://cdn.pixabay.com/video/2022/10/03/133712-756919807_large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <div class="hero-content">
+            <div class="wiggle-heart">❤️</div>
+            <h1 class="hero-title slide-up">
+                Hi Goluaaa Meri <span class="wave">👋</span>
+            </h1>
+            <p class="hero-subtitle slide-up delay-1">
+                I built something for you.
+            </p>
+            <button onclick="nextPage('page2.html')" class="btn-primary slide-up delay-2">
+                Begin
+            </button>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-toggle" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-love-11.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

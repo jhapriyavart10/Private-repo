@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Riddhi ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-romantic-rose-petals-falling-down-3241-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <div class="question-card float-animation">
+            <h2 class="question-title">Riddhi, I have a question for you.</h2>
+            <p class="question-text">Do you love me?</p>
+            
+            <div class="button-group" id="button-container">
+                <button onclick="nextPage('page-reasons.html')" class="btn-yes">
+                    Yes ❤️
+                </button>
+                <button id="no-btn" class="btn-no">
+                    No
+                </button>
+            </div>
+            
+            <p class="hint-text">
+                (You can try clicking it, but it won't make this any easier.)
+            </p>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-toggle" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-love-11.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+    <script>
+        const noBtn = document.getElementById('no-btn');
+        const buttonContainer = document.getElementById('button-container');
+        let hasMovedOnce = false;
+
+        // Move button to absolute positioning on first interaction
+        function makeAbsolute() {
+            if (!hasMovedOnce) {
+                const rect = noBtn.getBoundingClientRect();
+                const containerRect = buttonContainer.getBoundingClientRect();
+                
+                noBtn.style.position = 'absolute';
+                noBtn.style.left = (rect.left - containerRect.left) + 'px';
+                noBtn.style.top = (rect.top - containerRect.top) + 'px';
+                hasMovedOnce = true;
+            }
+        }
+
+        // Move button when clicked
+        noBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            makeAbsolute();
+            moveButton();
+        });
+
+        // Move button when mouse gets close
+        document.addEventListener('mousemove', (e) => {
+            if (!hasMovedOnce) return;
+            
+            const btnRect = noBtn.getBoundingClientRect();
+            const distance = Math.hypot(
+                e.clientX - (btnRect.left + btnRect.width / 2),
+                e.clientY - (btnRect.top + btnRect.height / 2)
+            );
+
+            if (distance < 80) {
+                moveButton();
+            }
+        });
+
+        // Touch support
+        noBtn.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            makeAbsolute();
+            moveButton();
+        });
+
+        function moveButton() {
+            const containerRect = buttonContainer.getBoundingClientRect();
+            const btnWidth = noBtn.offsetWidth;
+            const btnHeight = noBtn.offsetHeight;
+            
+            // Calculate safe boundaries (keep button visible within container)
+            const maxX = containerRect.width - btnWidth - 20;
+            const maxY = containerRect.height - btnHeight - 20;
+            const minX = 20;
+            const minY = 20;
+            
+            // Get current position
+            const currentX = parseFloat(noBtn.style.left) || 0;
+            const currentY = parseFloat(noBtn.style.top) || 0;
+            
+            // Generate new position far from current one
+            let newX, newY;
+            let attempts = 0;
+            do {
+                newX = Math.random() * (maxX - minX) + minX;
+                newY = Math.random() * (maxY - minY) + minY;
+                attempts++;
+            } while (
+                attempts < 10 &&
+                (Math.abs(newX - currentX) < 100 || Math.abs(newY - currentY) < 100)
+            );
+            
+            // Animate to new position
+            noBtn.style.transition = 'all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+            noBtn.style.left = newX + 'px';
+            noBtn.style.top = newY + 'px';
+            
+            // Add bounce effect
+            noBtn.classList.add('bounce');
+            setTimeout(() => {
+                noBtn.classList.remove('bounce');
+            }, 600);
+        }
+    </script>
+</body>
+</html>

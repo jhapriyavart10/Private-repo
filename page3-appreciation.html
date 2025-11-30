@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Riddhi ❤️</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade-in">
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-romantic-rose-petals-falling-down-3241-large.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div id="hearts-container"></div>
+
+    <div class="container">
+        <div class="appreciation-card">
+            <h2 class="appreciation-title fade-in-sequence">
+                Three things I genuinely appreciate about you
+            </h2>
+            
+            <div class="appreciation-list">
+                <div class="appreciation-item fade-in-sequence" style="animation-delay: 1s;">
+                    <div class="appreciation-number">1</div>
+                    <div class="appreciation-content">
+                        <h3>Your genuine warmth</h3>
+                        <p>The way you make people feel comfortable and heard when they talk to you. It's rare to find someone who listens like you do.</p>
+                    </div>
+                </div>
+
+                <div class="appreciation-item fade-in-sequence" style="animation-delay: 2s;">
+                    <div class="appreciation-number">2</div>
+                    <div class="appreciation-content">
+                        <h3>Your quiet confidence</h3>
+                        <p>You don't need to be loud to stand out. There's something magnetic about how grounded and authentic you are.</p>
+                    </div>
+                </div>
+
+                <div class="appreciation-item fade-in-sequence" style="animation-delay: 3s;">
+                    <div class="appreciation-number">3</div>
+                    <div class="appreciation-content">
+                        <h3>The way you light up</h3>
+                        <p>When you talk about things you care about, your whole energy changes. That passion is beautiful to witness.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button onclick="nextPage('page4.html')" class="btn-primary fade-in-sequence" style="animation-delay: 4s; margin-top: 2rem;">
+                Continue
+            </button>
+        </div>
+    </div>
+
+    <button id="music-toggle" class="music-toggle" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <audio id="bg-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-love-11.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
